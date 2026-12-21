@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a simple keylogger implemented in Python, designed for educational purposes. It captures keyboard events and logs them to a file, allowing you to see what keys were pressed during its execution. This tool is meant to be used in a controlled environment for learning and testing purposes only.
+This project is a simple keylogger implemented in Python, designed for educational purposes. It captures keyboard events and logs them to a file, allowing you to see what keys were pressed during its execution. This tool is meant to be used in a controlled environment for learning and testing purposes only. ONLY USE THIS FOR LEARNING PURPOSES!
 
 ### Features
 
